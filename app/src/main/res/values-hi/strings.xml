@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">मेरा टास्क</string>
+    <string name="task_added">टास्क जोड़ा गया</string>
+    <string name="task_updated">टास्क अपडेट किया गया</string>
+    <string name="task_not_updated">टास्क अपडेट नहीं हुआ</string>
+
+    <string name="task_not_deleted">टास्क डिलीट नहीं हुआ</string>
+    <string name="no_tasks_added">कोई टास्क नहीं जोड़ा गया</string>
+    <string name="task_not_found">टास्क नहीं मिला</string>
+    <string name="task_already_exists">टास्क पहले से मौजूद है</string>
+
+    <string name="task_deleted_successfully">टास्क सफलतापूर्वक डिलीट किया गया</string>
+
+    <!-- register page.xml -->
+
+    <string name="enter_task">अपना टास्क दर्ज करें</string>
+    <string name="enter_start_time">टास्क का शुरू समय</string>
+    <string name="enter_end_time">टास्क का समाप्त समय</string>
+    <string name="add_task">टास्क जोड़ें</string>
+    <string name="task_added_successfully">टास्क सफलतापूर्वक जोड़ा गया</string>
+    <string name="task_not_added">टास्क नहीं जोड़ा गया</string>
+    <string name="tap_btn_addtask">कोई टास्क नहीं जोड़ा गया!\nएक जोड़ने के लिए बटन दबाएं।</string>
+
+    <!-- item_todo.xml -->
+
+    <string name="task_name">टास्क का नाम</string>
+    <string name="task_d_t">10 – 12</string>
+    <string name="edit">संपादित करें</string>
+
+    <!-- show_dialog.xml -->
+
+    <string name="end_time">समाप्त समय</string>
+    <string name="start_time">शुरू समय</string>
+    <string name="cancel_btn">रद्द करें</string>
+    <string name="update_btn">अपडेट करें</string>
+
+    <!-- main activity.java -->
+
+    <string name="fill_all_fields">कृपया सभी फ़ील्ड भरें</string>
+    <string name="start_less_end">शुरू समय समाप्त समय से कम होना चाहिए</string>
+    <string name="please_ent_start">कृपया शुरू समय दर्ज करें</string>
+    <string name="please_ent_valid_nub">कृपया सही संख्या दर्ज करें</string>
+    <string name="update_task">टास्क अपडेट करें</string>
+    <string name="task_updated_successfully">टास्क सफलतापूर्वक अपडेट किया गया</string>
+    <string name="update_failed">अपडेट विफल रहा</string>
+    <string name="invalid_num_formate">अमान्य संख्या प्रारूप</string>
+    <string name="Delete_Task">टास्क हटाएं</string>
+    <string name="are_you_delete">क्या आप वाकई इस टास्क को हटाना चाहते हैं?</string>
+    <string name="ok_btn">ठीक है</string>
+    <string name="task_deleted">टास्क हटाया गया</string>
+
+
+<!--language_dialog.xml-->
+
+    <string name="select_language">भाषा चुनें</string>
+    <string name="english">English</string>
+    <string name="hindi">Hindi</string>
+
+<!--splashscreen-->
+    <string name="splash_desc">अपने दैनिक कार्यों को आसानी से व्यवस्थित करें</string>
+    <string name="developed_by">अर्पण डे द्वारा विकसित © 2026</string>
+
+</resources>
